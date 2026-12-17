@@ -15,6 +15,15 @@ window.groupMembers = [
     homepage: "./index.html",
     github: "https://github.com/pinzek",
   },
+  {
+    name: "Haochen Ye",
+    nameZh: "叶昊臣",
+    role: "Research Intern",
+    bio: "S.M. student at Harvard working on reinforcement learning for LLM post-training and trading.",
+    interests: "Reinforcement learning · LLM post-training · Quantitative trading",
+    photo: "./assets/members/HaochenYe-1.webp",
+    github: "https://github.com/HaochenYe-1",
+  },
 
   /*
   {
