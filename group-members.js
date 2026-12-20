@@ -24,6 +24,14 @@ window.groupMembers = [
     photo: "./assets/members/HaochenYe-1.webp",
     github: "https://github.com/HaochenYe-1",
   },
+  {
+    name: "Boyu Sun",
+    nameZh: "孙博宇",
+    role: "Box-to-Box Researcher",
+    bio: "Ph.D. student in Statistics at Shanghai University of Finance and Economics",
+    interests: "Reinforcement learning",
+    photo: "./assets/members/sby1008.jpg",
+  },
 
   /*
   {
