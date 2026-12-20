@@ -115,7 +115,8 @@ html { scroll-behavior: auto; scroll-padding-top: 112px; }
 .editorial-theme .portrait-frame picture { display: block; position: absolute; inset: 0; opacity: 0; transition: opacity 460ms ease; }
 .editorial-theme .portrait-frame picture[hidden], .photo-turn[hidden] { display: none; }
 .editorial-theme .portrait-frame img { object-position: center; transition: transform 600ms cubic-bezier(.2,.65,.3,1); }
-.editorial-theme .portrait-frame picture img { object-position: center 38%; }
+.editorial-theme .portrait-frame picture { background: var(--paper); }
+.editorial-theme .portrait-frame picture img { object-fit: contain; object-position: center; }
 .hero-portrait.is-coast .portrait-frame picture { opacity: 1; }
 .editorial-theme .hero-portrait figcaption {
   display: flex;
@@ -135,7 +136,7 @@ html { scroll-behavior: auto; scroll-padding-top: 112px; }
 .photo-arrow { font: 400 21px/1 var(--font-sans); transition: transform 260ms ease; }
 .hero-portrait:focus-within .photo-arrow { transform: translateX(4px); }
 @media (hover: hover) {
-  .hero-portrait:has(.photo-turn:hover) img { transform: scale(1.025); }
+  .hero-portrait:has(.photo-turn:hover) .portrait-frame > img { transform: scale(1.025); }
   .photo-turn:hover .photo-arrow { transform: translateX(4px); }
 }
 .editorial-theme .nav-list a::before {
